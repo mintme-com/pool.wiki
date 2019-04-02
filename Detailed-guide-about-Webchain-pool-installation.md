@@ -59,7 +59,7 @@ npm -v
 nvm list</code></pre>
 
 ### Installation of Webchaind
-Before completing the next steps make sure you are logged into the webchain userid created above. If you are not, there is a risk that your webchain mainnet files will be placed in the wrong location. The webchain database and key files should be located in <pre><code>/home/webchain/.webchain/mainnet</code></pre> but if you are logged on as root there is a risk that these files will be located in <pre><code>/root/.webchain/mainnet</code></pre>.
+Before completing the next steps make sure you are logged into the webchain userid created above. If you are not, there is a risk that your webchain mainnet files will be placed in the wrong location. The webchain database and key files should be located in <code>/home/webchain/.webchain/mainnet</code> but if you are logged on as root there is a risk that these files will be located in <code>/root/.webchain/mainnet</code>.
 - Download the latest Version of Webchaind
 <pre><code>wget https://github.com/webchain-network/webchaind/releases/download/v0.3.0/webchaind-0.3.0-linux-amd64.zip
 unzip webchaind-0.3.0-linux-amd64.zip -d .</code></pre>
