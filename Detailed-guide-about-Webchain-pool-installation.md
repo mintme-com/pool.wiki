@@ -7,11 +7,11 @@ In the next example distribution was installed with the user "webchain".
 (you just need to hit ENTER to continue, when you see “Is the information correct? [Y/n]” you type y)
  
 ### Installation of dependencies
-<pre><code>sudo apt-get install openssh-server software-properties-common build-essential tcl git unzip curl python net-tools nginx</code></pre>
+<pre><code>sudo apt-get install sudo wget openssh-server software-properties-common build-essential tcl git unzip curl python net-tools nginx</code></pre>
 (at some point it will ask you “Do you want to continue? [Y/n]” type y) 
 
 ### Installation of Redis server
-<pre><code>sudo add-apt-repository ppa:chris-lea/redis-server (it will ask you to press Enter or ctrl-c, choose to click Enter)
+<pre><code>sudo add-apt-repository ppa:chris-lea/redis-server (it will ask you to press Enter or ctrl-c, choose to click Enter. For Debian 10, no need to add this repository)
 sudo apt-get update
 sudo apt-get install redis-server</code></pre> 
 (at some point it will ask you “Do you want to continue? [Y/n]” type y)
@@ -61,9 +61,9 @@ nvm list</code></pre>
 ### Installation of Webchaind
 Before completing the next steps make sure you are logged into the webchain userid created above. If you are not, there is a risk that your webchain mainnet files will be placed in the wrong location. The webchain database and key files should be located in <code>/home/webchain/.webchain/mainnet</code> but if you are logged on as root there is a risk that these files will be located in <code>/root/.webchain/mainnet</code>.
 - Download the latest Version of Webchaind
-<pre><code>wget https://github.com/webchain-network/webchaind/releases/download/v0.3.0/webchaind-0.3.0-linux-amd64.zip
-unzip webchaind-0.3.0-linux-amd64.zip -d .</code></pre>
-Note: dot in the end of the comannd is not a typo, it’s an important part of the command)
+<pre><code>wget https://github.com/mintme-com/webchaind/releases/download/v0.7.0/webchaind-0.7.0-linux-amd64.zip
+unzip webchaind-0.7.0-linux-amd64.zip -d .</code></pre>
+Note: dot in the end of the command is not a typo, it’s an important part of the command)
 - Test that Webchaind is working properly
 <pre><code>./webchaind --help
 ./webchaind account list</code></pre>
@@ -93,7 +93,8 @@ Ctrl+X -> exit the editor
 ### BUILDING FRONTEND AND INSTALLATION OF THE POOL
 
 #### Installation of the pool 
-<pre><code>git clone https://github.com/webchain-network/webchain-pool.git
+<pre><code>git clone https://github.com/mintme-com/pool.git
+mv pool webchain-pool
 cd webchain-pool
 make
 cd /home/webchain/webchain-pool/www/config
@@ -112,7 +113,6 @@ Ctrl+X -> exit the editor
 npm install -g ember-cli@2.4.3 
 npm install -g bower
 npm install
-npm audit fix
 bower install
 ./build.sh</</code></pre>
 
@@ -671,7 +671,7 @@ After=network.target
 Type=simple
 User=webchain
 Group=webchain
-ExecStart=/home/webchain/webchaind --rpc --rpcaddr 127.0.0.1 --unlock “0xyour_address” --password /home/webchain/wallet.pass
+ExecStart=/home/webchain/webchaind --rpc --rpcaddr 127.0.0.1 --unlock '0xyour_address' --password /home/webchain/wallet.pass
 Restart=always
 
 [Install]
