@@ -7,7 +7,7 @@ In the next example distribution was installed with the user "webchain".
 (you just need to hit ENTER to continue, when you see “Is the information correct? [Y/n]” you type y)
  
 ### Installation of dependencies
-<pre><code>sudo apt-get install sudo wget openssh-server software-properties-common build-essential tcl git unzip curl python net-tools nginx</code></pre>
+<pre><code>apt-get install sudo wget openssh-server software-properties-common build-essential tcl git unzip curl python net-tools nginx</code></pre>
 (at some point it will ask you “Do you want to continue? [Y/n]” type y) 
 
 ### Installation of Redis server
