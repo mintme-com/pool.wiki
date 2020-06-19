@@ -802,6 +802,6 @@ systemctl status webchain-pool-payouts.service</code></pre>
 ### Open the browser and type your IP address or domain name (Example : 192.168.200.163 in my case). You should see this : http://take.ms/OUxvQ and http://take.ms/PeJcw 
 
 ### Now try to mine some WEB on the pool
-Source : https://github.com/webchain-network/webchaind/wiki/mining
+Source : https://github.com/mintme-com/webchaind/wiki/mining
 <b>IMPORTANT</b>: Make a backup of your pool's wallet (save it in a secure place)
 <pre><code>/home/webchain/.webchain/mainnet/keystore/UTC--2018-12-25T12-59-53.183289922Z--71a5de171cc7f23997267f4c18f30d682001bdf0</code></pre>
