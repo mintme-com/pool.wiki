@@ -11,7 +11,6 @@ In the next example distribution was installed with the user "webchain".
 (at some point it will ask you “Do you want to continue? [Y/n]” type y) 
 
 ### Installation of Redis server
-<pre><code>sudo add-apt-repository ppa:chris-lea/redis-server (it will ask you to press Enter or ctrl-c, choose to click Enter. For Debian 10, no need to add this repository)
 sudo apt-get update
 sudo apt-get install redis-server</code></pre> 
 (at some point it will ask you “Do you want to continue? [Y/n]” type y)
@@ -34,7 +33,7 @@ systemctl status redis-server</code></pre>
 
 ### Installation of Golang (GO)
 <pre><code>cd /home/webchain/
-curl -O https://dl.google.com/go/go1.11.4.linux-amd64.tar.gz
+curl -O https://dl.google.com/go/go1.13.3.linux-amd64.tar.gz
 tar -C /usr/local -xzf go1.11.4.linux-amd64.tar.gz
 su webchain </code></pre>
 
@@ -53,7 +52,7 @@ go env</code></pre>
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
-nvm install v8.15.0
+nvm install v8.17.0
 command -v nvm
 npm -v
 nvm list</code></pre>
@@ -61,8 +60,8 @@ nvm list</code></pre>
 ### Installation of Webchaind
 Before completing the next steps make sure you are logged into the webchain userid created above. If you are not, there is a risk that your webchain mainnet files will be placed in the wrong location. The webchain database and key files should be located in <code>/home/webchain/.webchain/mainnet</code> but if you are logged on as root there is a risk that these files will be located in <code>/root/.webchain/mainnet</code>.
 - Download the latest Version of Webchaind
-<pre><code>wget https://github.com/mintme-com/webchaind/releases/download/v0.7.0/webchaind-0.7.0-linux-amd64.zip
-unzip webchaind-0.7.0-linux-amd64.zip -d .</code></pre>
+<pre><code>wget https://github.com/mintme-com/webchaind/releases/download/v0.8.0/webchaind-0.8.0-linux-amd64.zip
+unzip webchaind-0.8.0-linux-amd64.zip -d .</code></pre>
 Note: dot in the end of the command is not a typo, it’s an important part of the command)
 - Test that Webchaind is working properly
 <pre><code>./webchaind --help
