@@ -34,7 +34,7 @@ systemctl status redis-server</code></pre>
 ### Installation of Golang (GO)
 <pre><code>cd /home/webchain/
 curl -O https://dl.google.com/go/go1.13.3.linux-amd64.tar.gz
-tar -C /usr/local -xzf go1.11.4.linux-amd64.tar.gz
+tar -C /usr/local -xzf go1.13.3.linux-amd64.tar.gz
 su webchain </code></pre>
 
 ### Setting GOPATH and PATH
